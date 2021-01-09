@@ -1,4 +1,4 @@
-## 1. Register the CQRS module in your app root module.
+## 1. Register the CQRS module in the root module of your app.
 
 This allows access to such global services as `EventBus`, `CommandBus`, `QueryBus`, and `ErrorBus`.
 
@@ -17,7 +17,7 @@ export class AppModule {
 
 ## 2. Implement the feature module
 
-Typically, the feature module is the one lazy-loaded when user navigates to a certain route.
+Typically, the feature module is the one lazy-loaded when the user navigates to a certain route.
 
 ### 2.1. Declare feature-specific commands:
 
