@@ -1,5 +1,3 @@
-## Table of contents
-
 #### Documentation
 
 * [Quick Start](https://github.com/ngry-project/cqrs/wiki/Quick-Start)
