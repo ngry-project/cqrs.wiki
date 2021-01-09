@@ -1,4 +1,4 @@
-## 1. Register the CQRS module in the root module of your app.
+## 1. Register the CQRS module in the root module of your app
 
 This allows access to such global services as `EventBus`, `CommandBus`, `QueryBus`, and `ErrorBus`.
 
@@ -19,7 +19,7 @@ export class AppModule {
 
 Typically, the feature module is the one lazy-loaded when the user navigates to a certain route.
 
-### 2.1. Declare feature-specific commands:
+### 2.1. Declare feature-specific commands
 
 ```ts
 export class PrepareAttachmentsCommand {
@@ -29,7 +29,9 @@ export class PrepareAttachmentsCommand {
   ) {
   }
 }
+```
 
+```ts
 export class SaveEntityCommand {
   constructor(
     readonly entity: Entity,
@@ -37,7 +39,9 @@ export class SaveEntityCommand {
   ) {
   }
 }
+```
 
+```ts
 export class AddAttachmentsCommand {
   constructor(
     readonly entity: Entity,
@@ -47,7 +51,7 @@ export class AddAttachmentsCommand {
 }
 ```
 
-### 2.2. Declare feature-specific events:
+### 2.2. Declare feature-specific events
 
 ```ts
 export class FormSubmitEvent {
@@ -57,7 +61,9 @@ export class FormSubmitEvent {
   ) {
   }
 }
+```
 
+```ts
 export class PrepareAttachmentsDoneEvent {
   constructor(
     readonly entity: Entity,
@@ -65,7 +71,9 @@ export class PrepareAttachmentsDoneEvent {
   ) {
   }
 }
+```
 
+```ts
 export class SaveEntityDoneEvent {
   constructor(
     readonly entity: Entity,
@@ -73,7 +81,9 @@ export class SaveEntityDoneEvent {
   ) {
   }
 }
+```
 
+```ts
 export class SaveAttachmentsDoneEvent {
   constructor(
     readonly entity: Entity,
@@ -83,7 +93,7 @@ export class SaveAttachmentsDoneEvent {
 }
 ```
 
-### 2.3. Register feature-specific command, event, query, error handlers and sagas in feature module:
+### 2.3. Register feature-specific command, event, query, error handlers and sagas in feature module
 
 ```ts
 import { NgModule } from '@angular/core';
