@@ -5,6 +5,10 @@
 **Documentation**
 
 * [What is CQRS](https://github.com/ngry-project/cqrs/wiki/What-is-CQRS)
+* [Commands and command handlers](https://github.com/ngry-project/cqrs/wiki/Commands-and-command-handlers)
+* [Queries and query handlers](https://github.com/ngry-project/cqrs/wiki/Queries and query handlers)
+* [Events and event handlers](https://github.com/ngry-project/cqrs/wiki/Events-and-event-handlers)
+* [Sagas](https://github.com/ngry-project/cqrs/wiki/Sagas)
 
 **Examples**
 
