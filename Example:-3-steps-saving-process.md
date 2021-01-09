@@ -1,3 +1,11 @@
+This example demonstrates how to implement a complex save operation which includes 3 steps using CQRS.
+
+Say, in order to perform save operation, we have to go through these steps:
+
+1. create attachments from the data list;
+2. save entity data (submit HTTP request with JSON payload);
+3. associate created attachments with the entity.
+
 ## 1. Register the CQRS module in the root module of your app
 
 This allows access to such global services as `EventBus`, `CommandBus`, `QueryBus`, and `ErrorBus`.
