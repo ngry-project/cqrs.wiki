@@ -1,7 +1,7 @@
 #### Documentation
 
-* [Quick Start](https://github.com/ngry-project/cqrs/wiki/Quick-Start)
 * [What is CQRS](https://github.com/ngry-project/cqrs/wiki/What-is-CQRS)
+* [Quick Start](https://github.com/ngry-project/cqrs/wiki/Quick-Start)
 
 #### Examples
 
