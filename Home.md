@@ -1,6 +1,6 @@
 **Getting Started**
 
-* [Quick Start](https://github.com/ngry-project/cqrs/wiki/Quick-Start)
+* [Quick Started](https://github.com/ngry-project/cqrs/wiki/Quick-Start)
 
 **Documentation**
 
