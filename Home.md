@@ -13,4 +13,4 @@
 
 **Example**
 
-* (In Progress) Explore [CQRS in action](https://github.com/ngry-project/cqrs-in-action) repository with Angular app which demonstrates CQRS usage.
+* [CQRS in action](https://github.com/ngry-project/cqrs-in-action) - Repository with Angular app which demonstrates CQRS usage (WIP).
