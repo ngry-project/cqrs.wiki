@@ -11,6 +11,6 @@
 * [Sagas](https://github.com/ngry-project/cqrs/wiki/Sagas)
 * [Error handling](https://github.com/ngry-project/cqrs/wiki/Error-handling)
 
-**Examples**
+**Example**
 
-* [3 steps saving process](https://github.com/ngry-project/cqrs/wiki/Example:-3-steps-saving-process)
+* (In Progress) Explore [CQRS in action](https://github.com/ngry-project/cqrs-in-action) repository with Angular app which demonstrates CQRS usage.
