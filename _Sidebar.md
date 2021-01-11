@@ -13,4 +13,4 @@
 
 **Examples**
 
-* [3 steps saving process](https://github.com/ngry-project/cqrs/wiki/Example:-3-steps-saving-process)
+* [CQRS in action](https://github.com/ngry-project/cqrs-in-action)
